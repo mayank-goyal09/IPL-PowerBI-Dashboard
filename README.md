@@ -28,6 +28,81 @@ Whether you're analyzing team strategies, comparing performances, or simply reli
 - **Highest Runs Tracker**: Identify the most high-scoring matches of the season
 - **Win Distribution Charts**: Compare team performances side-by-side
 
+## 🎯 Deep Dive: Player Performance Analytics (Page 2)
+
+Page 2 of the dashboard takes you beyond team statistics into the heart of individual brilliance - where every run, every wicket, and every boundary tells a player's story.
+
+### 🏆 Batsman Scorecard Highlights
+
+**The Run Machines:**
+- **Sai Sudharsan (GT)** emerges as the tournament's highest scorer with an incredible **759 runs** - a masterclass in consistency!
+- **Suryakumar Yadav (MI)** follows closely with **717 runs**, proving why he's one of the most feared batsmen
+- **Mitchell Marsh (LSG)** slammed **627 runs** with aggressive intent
+
+**Strike Rate Kings:**
+- **Nicholas Pooran (LSG)** with a blistering **196.25 strike rate** - pure entertainment!
+- **Abhishek Sharma (MI)** at **193.39** - every ball is a potential boundary
+- These numbers show it's not just about scoring runs, it's about scoring them FAST
+
+**Century Makers:**
+- The season witnessed **6 hundreds** from players like KL Rahul, Mitchell Marsh, and Sab Sudharsan
+- Plus **7 fifties** showing depth in batting performances
+- Total runs by featured batsmen: **8,569 runs** - that's serious firepower!
+
+### 🎯 Bowler Scorecard Excellence
+
+**Economy Rate Champions:**
+- **Jasprit Bumrah** leads with an exceptional **6.67 economy rate** - virtually unplayable!
+- **Josh Hazlewood** at **8.77** shows world-class consistency
+- In T20 cricket, where runs fly, these economy rates are gold
+
+**Best Bowling Figures:**
+- Multiple **4-wicket hauls**: Jasprit Bumrah (4--22), Josh Hazlewood (4--33), Krunal Pandya (4--45)
+- These are match-winning performances that changed game outcomes
+- Shows how quality bowling can dominate even in a batsman's format
+
+**Consistent Performers:**
+- Arshdeep Singh (3--16), Vaibhav Arora (3--29), Sai Kishore (3--30)
+- Regular wicket-takers who kept the pressure on throughout the tournament
+
+### 💥 Boundary Bonanza
+
+**The Numbers That Thrill:**
+- **1,297 sixes** - That's approximately **17.5 sixes per match**! Imagine the crowd going wild!
+- **2,251 fours** - Proper cricket shots, timing, and placement
+- **Total boundaries: 3,548** - Every match was a spectacle
+
+**What This Means:**
+- High entertainment value - fans got their money's worth
+- Aggressive cricket - teams went for wins, not just survival
+- Balance between power-hitting (sixes) and placement (fours)
+
+### 🥊 Wicket Warriors
+
+- **872 total wickets** fell across the tournament
+- **Prasidh Krishna** and **Noor Ahmad** lead the wicket-takers chart with 20+ wickets each
+- **Trent Boult**, **Josh Hazlewood**, and **Arshdeep Singh** formed a formidable bowling group
+- This shows bowlers fought back despite the batting onslaught
+
+### 🎮 Player Workload Insights
+
+**Most Matches Played:**
+- **Nicholas Pooran** leads with approximately **40 matches** - ultimate team reliance
+- **Shreyas Iyer** and **Suryakumar Yadav** close behind
+- These players are the backbone of their teams, trusted in every situation
+
+### ✨ Why Page 2 Matters
+
+While Page 1 showed us which teams won, Page 2 reveals **WHO made it happen**. It's the difference between knowing Mumbai Indians won and understanding that Suryakumar Yadav's 717 runs at a strike rate that kept bowlers awake at night was a key reason why.
+
+This page is perfect for:
+- **Fantasy League Players**: Know who's scoring consistently
+- **Cricket Analysts**: Understand player form and impact
+- **Fans**: Appreciate individual brilliance beyond team victories
+- **Scouts**: Identify emerging talent and consistent performers
+
+The dashboard beautifully balances team analytics (Page 1) with individual heroics (Page 2), giving you the complete IPL 2025 picture - from strategic team battles to moments of individual genius that made us jump off our seats!
+
 ## 🛠️ Tools Used
 
 - **Power BI Desktop**: For creating interactive visualizations and dashboards
